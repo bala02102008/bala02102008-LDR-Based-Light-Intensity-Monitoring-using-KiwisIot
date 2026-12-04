@@ -20,6 +20,9 @@ The main objective of this project is to monitor light intensity in real time us
 - KiWiS IoT Platform
 
 ## 🔌 Circuit Diagram
+
+<img width="951" height="376" alt="circuit_diagram (1)" src="https://github.com/user-attachments/assets/dd9f2295-0dd5-4bd7-8134-ac5edfeb023d" />
+
 | LDR Module | NodeMCU |
 |------------|---------|
 | VCC        | 3V3     |
@@ -36,6 +39,8 @@ The main objective of this project is to monitor light intensity in real time us
 4. The sensor data is sent to the KiWiS IoT platform.
 5. The light intensity value is displayed on the IoT dashboard.
 6. The value changes when the surrounding light changes.
+<img width="1600" height="859" alt="kiwisIot_ldr_executing_image" src="https://github.com/user-attachments/assets/85dbc6bb-a8fd-478a-a687-75e2ca96cb16" />
+ 
 
 ## 📊 Output
 The IoT dashboard displays the LDR sensor reading in real time.
