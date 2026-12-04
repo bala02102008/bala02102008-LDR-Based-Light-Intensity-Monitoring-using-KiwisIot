@@ -1,7 +1,7 @@
-# LDR Based Light Intensity Monitoring using IoT
+# LDR Based Light Intensity Monitoring using KiwisIoT
 
 ## 📌 Project Description
-This project uses an LDR (Light Dependent Resistor) sensor to measure the intensity of light. The sensor value is collected by a microcontroller (NodeMCU ESP8266) and monitored through an IoT platform using **KiWiS IoT**.
+This project uses an LDR (Light Dependent Resistor) sensor to measure the intensity of light. The sensor value is collected by a microcontroller (NodeMCU ESP8266) and monitored through an IoT platform using **KiwisIoT**.
 
 ## 🎯 Objective
 The main objective of this project is to monitor light intensity in real time using an LDR sensor and display the sensor readings through an IoT platform.
@@ -17,7 +17,7 @@ The main objective of this project is to monitor light intensity in real time us
 
 ## 💻 Software Used
 - Arduino IDE
-- KiWiS IoT Platform
+- KiwisIoT Platform
 
 ## 🔌 Circuit Diagram
 
@@ -36,7 +36,7 @@ The main objective of this project is to monitor light intensity in real time us
 1. The LDR sensor detects the surrounding light.
 2. The LDR produces an analog value based on the light intensity.
 3. The microcontroller reads the sensor value.
-4. The sensor data is sent to the KiWiS IoT platform.
+4. The sensor data is sent to the KiwisIoT platform.
 5. The light intensity value is displayed on the IoT dashboard.
 6. The value changes when the surrounding light changes.
  
@@ -44,13 +44,13 @@ The main objective of this project is to monitor light intensity in real time us
 ## 📊 Output
 The IoT dashboard displays the LDR sensor reading in real time.
 
-**Flow:** Light Intensity → LDR Sensor → Microcontroller → Wi-Fi → KiWiS IoT Dashboard
+**Flow:** Light Intensity → LDR Sensor → Microcontroller → Wi-Fi → KiwisIoT Dashboard
 
 ### Hardware Setup (Real-Time)
 <img width="1599" height="617" alt="real_time_circuit_image" src="https://github.com/user-attachments/assets/1008563a-19dc-41dd-a129-afc543696e93" />
 
 
-### KiWiS IoT Dashboard
+### KiwisIoT Dashboard
 The dashboard shows a gauge with the light level (0–1023) and a text widget showing the light state (e.g., `MEDIUM`).
 
 <img width="1600" height="859" alt="kiwisIot_ldr_executing_image" src="https://github.com/user-attachments/assets/aa83f30f-354e-4687-aef9-ea882c2effae" />
