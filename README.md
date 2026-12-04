@@ -21,7 +21,6 @@ The main objective of this project is to monitor light intensity in real time us
 
 ## 🔌 Circuit Diagram
 
-<img width="951" height="376" alt="circuit_diagram (1)" src="https://github.com/user-attachments/assets/dd9f2295-0dd5-4bd7-8134-ac5edfeb023d" />
 
 | LDR Module | NodeMCU |
 |------------|---------|
@@ -30,7 +29,8 @@ The main objective of this project is to monitor light intensity in real time us
 | AO         | A0      |
 | DO         | Not connected |
 
-![Circuit Diagram](images/circuit_diagram.png)
+<img width="951" height="376" alt="circuit_diagram (1)" src="https://github.com/user-attachments/assets/bced617f-b320-44c3-aab8-395d9221db78" />
+
 
 ## ⚙️ Working
 1. The LDR sensor detects the surrounding light.
@@ -39,7 +39,6 @@ The main objective of this project is to monitor light intensity in real time us
 4. The sensor data is sent to the KiWiS IoT platform.
 5. The light intensity value is displayed on the IoT dashboard.
 6. The value changes when the surrounding light changes.
-<img width="1600" height="859" alt="kiwisIot_ldr_executing_image" src="https://github.com/user-attachments/assets/85dbc6bb-a8fd-478a-a687-75e2ca96cb16" />
  
 
 ## 📊 Output
@@ -48,12 +47,14 @@ The IoT dashboard displays the LDR sensor reading in real time.
 **Flow:** Light Intensity → LDR Sensor → Microcontroller → Wi-Fi → KiWiS IoT Dashboard
 
 ### Hardware Setup (Real-Time)
-![Real Time Circuit](images/real_time_circuit_image.jpeg)
+<img width="1599" height="617" alt="real_time_circuit_image" src="https://github.com/user-attachments/assets/1008563a-19dc-41dd-a129-afc543696e93" />
+
 
 ### KiWiS IoT Dashboard
 The dashboard shows a gauge with the light level (0–1023) and a text widget showing the light state (e.g., `MEDIUM`).
 
-![KiWiS IoT Dashboard](images/kiwisIot_ldr_executing_image.jpeg)
+<img width="1600" height="859" alt="kiwisIot_ldr_executing_image" src="https://github.com/user-attachments/assets/aa83f30f-354e-4687-aef9-ea882c2effae" />
+
 
 ## 🚀 Future Enhancement
 - Automatic light ON/OFF control
